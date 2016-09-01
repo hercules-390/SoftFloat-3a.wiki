@@ -4,6 +4,12 @@ This is a modified version of Dr. John Hauser's Softfloat 3a package.  You can f
 
 The modifications enable this variant of the Softfloat 3a library to be used as part of the binary floating point emulation included in Hercules 4.0 (Hyperion).
 
-Modifications to Softfloat 3a routines have been placed in the public domain.  The original code, including the unmodified portions of those routines that have been modified, are subject to the original Softfloat 3a license.  
+Useful links:
 
-Three added routines have been copyright by the author and are available for use under the terms of a 3-clause BSD license that may be found at the start of each of the three routines.  
+* Summary of modifications to Softfloat 3a
+* List of modified routines
+* List of added routines
+
+Modifications to Softfloat 3a routines have been placed in the public domain.  The original code, including the unmodified portions of those routines that have been modified, are subject to the original Softfloat 3a license.  The complete license agreement is at the beginning of each added routine.  
+
+Three added routines have been copyright by the author and are available for use under the terms of a 3-clause BSD license that may be found at the start of each of the three routines.  The complete license agreement is at the beginning of each added routine.  
