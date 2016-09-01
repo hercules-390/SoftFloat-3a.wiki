@@ -8,7 +8,7 @@ Useful links:
 
 * Summary of modifications to Softfloat 3a
 * List of modified routines
-* 
+* [List of Added Routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Added-routines)
 
 Modifications to Softfloat 3a routines have been placed in the public domain.  The original code, including the unmodified portions of those routines that have been modified, are subject to the original Softfloat 3a license.  The complete license agreement is at the beginning of each added routine.  
 
