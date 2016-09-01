@@ -10,4 +10,4 @@ The argument is the scale factor to be applied to the result in addition to the 
 
 If, after application of the target precision's bias and the scaling factor, the resulting exponent is to large or small for the target precision, a Signaling NaN with payload 0xDEAD is returned instead of the scaled result.  
 
-Refer to the IBM z/Architecture Principles of Operation, SA22-7832-10, chapter 19, for details on scaled results and appropriate scale factors for different instructions and target precisions.   
+Refer to the _IBM z/Architecture Principles of Operation_, SA22-7832-10, Chapter 19, Binary Floating Point Instructions, for details on scaled results and appropriate scale factors for different instructions and target precisions.   
