@@ -1,0 +1,1 @@
+The following additions to Softfloat 3a were required to enable Binary Floating Point support consistent with the z/Architecture Principles of Operation, Eleventh Edition (March, 2015), SA22-7832-10.
