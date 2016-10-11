@@ -1,7 +1,32 @@
 Two flags and several variables comprising one saved value have been added to Softfloat 3a to support IBM Binary Floating Point.  The flags and variables were added to softfloat.c and declared in include/softfloat.h.
 
-###Support for the return of scaled results:
+* [New Rounding Mode: Round for Shorter Precision](https://github.com/hercules-390/SoftFloat-3a/wiki/New-Global-Flags-and-Values/_edit#new-rounding-mode-round-for-shorter-precision)
+* [Added Exception Flags](https://github.com/hercules-390/SoftFloat-3a/wiki/New-Global-Flags-and-Values/_edit#added-exception-flags)
+* [Support the Return of Scaled Results](https://github.com/hercules-390/SoftFloat-3a/wiki/New-Global-Flags-and-Values/_edit#support-the-return-of-scaled-results)
 
+
+####New Rounding Mode: Round for Shorter Precision
+
+    softfloat_round_stickybit
+
+This value that can be assigned to 'softfloat_roundingMode' to indicate that any rounding should be consistent with the IBM definition of Round for Shorter Precision.  The brief description of this rounding mode is that if bits were shifted out of the rightmost position of the target format, the lowest-order signficand bit will be a one-bit.
+
+
+####Added Exception Flags
+
+The following two enumerated values were added to `softfloat_exceptionFlags`.
+
+    softfloat_flag_incremented = 32
+    softfloat_flag_tiny = 64
+
+These values may appear with any other value in `softfloat_exceptionFlags`.  They have the following meanings:
+
+* `softfloat_flag_incremented` - The value stored in the target format is larger in magnitude than the precision independent value.  This flag is set for all roundings, not just roundings to floating point formats.  For example, this flag would be set when rounding +1.8 to a signed integer using and effective rounding mode of Round to Nearest, Ties to Even.  
+
+* `softfloat_flag_tiny` - The value is less than Nmin for the target precision.  This flag is set only for floating point results.  The returned result is zero with the sign of the precision-independent result.  A scaled result may be retrieved using the appropriate fxx_scaledResult() function with a target-appropriate scale factor. 
+
+
+####Support the Return of Scaled Results
 
      uint_fast64_t softfloat_rawSig64;       /* Rounded significand bits 0-63         */
      uint_fast64_t softfloat_rawSig0;        /* Rounded significand bits 64-128       */
