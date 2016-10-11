@@ -1,5 +1,7 @@
 The following Softfloat 3a functions have been changed to support the requirements of Binary Floating Point support in Hercules.  All changes are enclosed by the preprocessor directives #ifdef IBM_IEEE/#else/#endif.  The preprocessor variable IBM_IEEE is defined in softfloat.h.  
 
+Commentary at the beginning of each changed routine identifies the functionality changed.  Generally, the same changes were made to each "flavor" of routine.  For example, changes to f64_to_ui64.c are mirrored in f32_to_ui64.c and f128_to_ui128.c.  The 128-bit versions are a fair bit more complex in the original and with respect to modifications than the 32-bit and 64-bit routines because any arithmetic must be done in c code; no attempt is made to exploit any 128-bit unsigned integer hardware support.  
+
     f32_to_ui64.c        Convert float to unsigned 64-bit integer
     f64_to_ui64.c
     f128_to_ui64.c
