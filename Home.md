@@ -9,6 +9,7 @@ The modifications enable this variant of the Softfloat 3a library to be used as 
 Useful links:
 
 * [Summary of Changes](https://github.com/hercules-390/SoftFloat-3a/wiki/Summary-of-Changes)
+* [New Global Flags and Values](https://github.com/hercules-390/SoftFloat-3a/wiki/New-Global-Flags-and-Values)
 * [List of Modified Routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Changed-Functions)
 * [List of Added Routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Added-Functions)
 
