@@ -22,6 +22,6 @@ The following Softfloat 3a functions have been changed to support the requiremen
     include/softfloat.h  Softfloat 3a declarations
 
     8086-SSE/specialize.h          Default NaNs
-    8086-SSe/s_propagateNaNF32UI   NaN propagation
-    8086-SSe/s_propagateNaNF64UI
-    8086-SSe/s_propagateNaNF128UI
+    8086-SSE/s_propagateNaNF32UI   NaN propagation
+    8086-SSE/s_propagateNaNF64UI
+    8086-SSE/s_propagateNaNF128UI
