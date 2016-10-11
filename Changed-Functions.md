@@ -1,0 +1,1 @@
+The following Softfloat 3a functions have been changed to support the requirements of Binary Floating Point support in Hercules.
