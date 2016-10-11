@@ -11,7 +11,7 @@ The following Softfloat 3a functions have been changed to support the requiremen
     s_addMagsF128.c
     s_mulAddF32.c        Multiply and Add
     s_mulAddF64.c
-    s_roundPackToF32.c   Round and pack to floating interchange format
+    s_roundPackToF32.c   Round and pack to floating point interchange format
     s_roundPackToF64.c
     s_roundPackToF128.c
     s_roundPackToI32.c   Round and pack to signed integer
