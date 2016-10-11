@@ -1,1 +1,5 @@
 The following additions to Softfloat 3a were required to enable Binary Floating Point support consistent with the z/Architecture Principles of Operation, Eleventh Edition (March, 2015), SA22-7832-10.
+
+* Addition of a rounding mode to support IBM Round for Shorter Precision (RFS).  RFS corresponds to "sticky bit" rounding where the low-order bit of the significand is set to 1 if any 1-bits were shifted out when storing the precision-independent value in the target format. 
+* Addition of an exception flag that indicates the rounded result was incremented, to support the IBM Data Exception Codes (DXCs) that include "incremented" in their status.
+* Addition of an exception flag that indicates a subnormal result was created.  This allows emulation code to raise underflow when underflow is trappable and a subnormal result is created.  Note that many subnormals round to zero when rounded into the target format; examination of the result value is not sufficient to determine if a subnormal value was created.  
