@@ -8,7 +8,7 @@ The modifications enable this variant of the Softfloat 3a library to be used as 
 
 Useful links:
 
-* Summary of modifications
+* [Summary of modifications](https://github.com/hercules-390/SoftFloat-3a/wiki/Summary-of-modifications)
 * List of modified routines
 * [List of Added Routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Added-routines)
 
