@@ -18,5 +18,10 @@ The following Softfloat 3a functions have been changed to support the requiremen
     s_roundPackToI64.c
     s_roundPackToUI32.c  Round and pack to unsigned integer
     s_roundPackToUI64.c
-    softfloat.h          Softfloat 3a declarations
     softfloat_state.c    Softfloat 3a Global State
+    include/softfloat.h  Softfloat 3a declarations
+
+    8086-SSE/specialize.h          Default NaNs
+    8086-SSe/s_propagateNaNF32UI   NaN propagation
+    8086-SSe/s_propagateNaNF64UI
+    8086-SSe/s_propagateNaNF128UI
