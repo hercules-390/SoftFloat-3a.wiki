@@ -8,8 +8,8 @@ The modifications enable this variant of the Softfloat 3a library to be used as 
 
 Useful links:
 
-* [Summary of modifications](https://github.com/hercules-390/SoftFloat-3a/wiki/Summary-of-modifications)
-* [List of modified routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Changed-Functions)
+* [Summary of Changes](https://github.com/hercules-390/SoftFloat-3a/wiki/Summary-of-Changes)
+* [List of Modified Routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Changed-Functions)
 * [List of Added Routines](https://github.com/hercules-390/SoftFloat-3a/wiki/Added-Functions)
 
 Modifications to Softfloat 3a routines have been placed in the public domain.  The original code, including the unmodified portions of those routines that have been modified, are subject to the original Softfloat 3a license.  The complete license agreement is at the beginning of each Softfloat 3a routine.  
