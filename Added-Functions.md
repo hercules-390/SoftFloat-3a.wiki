@@ -6,8 +6,16 @@ All three added routines return the scaled floating point result from the most r
      float64_t  f64_scaledResult(int_fast16_t)
      float128_t f128_scaledResult(int_fast16_t)
 
-The argument is the scale factor to be applied to the result in addition to the normal bias for the target precision.  There is no range testing of the scale factor.  While any scaling factor may be used, unpredictable results occur with use of other than those scale factors appropriate for the target precision and operation being performed.  
+The argument is the scale factor to be applied to the result in addition to the normal bias for the target precision.  There is no range testing of the scale factor.  While any scaling factor may be used, unpredictable results occur with use of other than those scale factors appropriate for the returned precision and operation being performed.  
+
+These routines are used for two purposes:
+* To return a scaled result in the same precision as the original result was to be returned in.
+* To return a scaled result in the source operand precision, used for Load Rounded.
+
+Emulation of Load Rounded is performed using the Softfloat routines f64_to_32(), f128_to_64(), and f128_to_32().  If, for example, a call to f64_to_32() creates a requirement for Load Rounded to return a scaled result, a call to f64_scaledResult() is used to obtain it.  Coding for LEDBR/LEDBRA in ieee.c in Hercules provides an example of this use of scaled results.  
+
+Arithemetic instruction emulation code in ieee.c provides examples for the first use of fxx_scaledResult().
 
 If, after application of the target precision's bias and the scaling factor, the resulting exponent is to large or small for the target precision, a Signaling NaN with payload 0xDEAD is returned instead of the scaled result.  
 
-Refer to the _IBM z/Architecture Principles of Operation_, SA22-7832-10, Chapter 19, Binary Floating Point Instructions, for details on scaled results and appropriate scale factors for different instructions and target precisions.   
+Refer to the _IBM z/Architecture Principles of Operation_, SA22-7832-10, Chapter 19, Binary Floating Point Instructions, for details on scaled results and appropriate scale factors for different instructions and target precisions.   In particular, Figure 19-8 (part 2 of 2) on page 19-9 of this reference manual specifies when scaled results are to be returned and how results should be scaled.  
