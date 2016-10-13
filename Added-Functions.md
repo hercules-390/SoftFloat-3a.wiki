@@ -8,7 +8,7 @@ All three added routines return the scaled floating point result from the most r
 
 The argument is the scale factor to be applied to the result in addition to the normal bias for the target precision.  There is no range testing of the scale factor.  While any scaling factor may be used, unpredictable results occur with use of other than those scale factors appropriate for the returned precision and operation being performed.  
 
-For a brief layman's discussion of scaled results, please see Scaled Results in this Wiki.  
+For a brief layman's discussion of scaled results, please see [Scaled Results](https://github.com/hercules-390/SoftFloat-a/wiki/scale-factors) in this Wiki.  
 
 For the authoritative source, please refer to the _IBM z/Architecture Principles of Operation_, SA22-7832-10, Chapter 19, Binary Floating Point Instructions, for details on scaled results and appropriate scale factors for different instructions and target precisions.   In particular, Figure 19-8 (part 2 of 2) on page 19-9 of this reference manual specifies when scaled results are to be returned and how results should be scaled.  
 
