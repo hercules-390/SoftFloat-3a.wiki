@@ -6,4 +6,8 @@ Should you wish to modify additional Softfloat 3a files, you will need to copy t
 
 For clarity of modifications versus original code, you should bracket all changed code with "#ifdef IBM_IEEE/#else/#endif" preprocessor directives.  See any of the currently modified files for an example.  
 
-The current Softfloat package distribution may be found here: (http://www.jhauser.us/arithmetic/SoftFloat.html)[http://www.jhauser.us/arithmetic/SoftFloat.html].  Note that Softfloat 3b is current; the additions and corrections included in Softfloat 3b are not required for a build of Hercules that conforms to z hardware.  
+The current Softfloat package distribution may be found here: 
+
+* [http://www.jhauser.us/arithmetic/SoftFloat.html](http://www.jhauser.us/arithmetic/SoftFloat.html)
+
+Note that Softfloat 3b is current; the additions and corrections included in Softfloat 3b are not required for a build of Hercules that conforms to z hardware.  
