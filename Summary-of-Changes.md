@@ -12,7 +12,7 @@ These changes represent adaptation of Softfloat 3a to the implementation-specifi
 
 * Addition of an exception flag that indicates a subnormal result was created.  This allows emulation code to raise underflow when underflow is trappable and a subnormal result is created.  Note that subnormals often round to zero when stored into the target format; examination of the result value is not sufficient to determine if a subnormal value was created.  Subnormal results created when underflow is trappable result in an underflow exception trap, DXC codes 0x10, 0x18, or 0x1c as appropriate, and return of a scaled result.  See the last three rows of Figure 19-8 on page 19-9 of SA22-7832-10.  
 
-* Changed the default NaN from a negative to positive sign to conform to IBM requirements, as described on from negative to positive signs per SA22-7832-10, page 9-3, left hand column, heading "Default QNaN."
+* Changed the default NaN from a negative to positive sign to conform to IBM requirements, as described in SA22-7832-10, page 9-3, left hand column, heading "Default QNaN."
 
 * Changed the default for "detect tininess" to "detect tininess before rounding," consistent with the discussion on page 9-22, Programming Notes, 3(b), and following "Each of the above items is discussed below," (b) second paragraph, right hand column, of SA22-7832-10.
 
