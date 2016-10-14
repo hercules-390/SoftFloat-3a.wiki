@@ -16,7 +16,7 @@ The following scale factors are used for all instructions other than Load Rounde
 * Long BFP: +1536 (underflow), -1536 (overflow)
 * Extended BFP: +24576 (underflow), -24576 (overflow)
 
-The following scale factors are used for Load Rounded.  Because Load Rounded scaled results are returned in the source  format, scale factors are appropriate to the source format, not the target.  Note that Load Rounded never returns a short BFP result when scaling is required. 
+The following scale factors are used for Load Rounded.  Because Load Rounded scaled results are returned in the source  format, scale factors are appropriate to the source format, not the target.  Note that Load Rounded never returns a short BFP result when scaling is required, _i.e., when underflow or overflow are trappable. 
 
 * Long BFP: +512 (underflow), -512 (overflow)
 * Extended BFP: +8192 (underflow), -8192 (overflow)
