@@ -1,6 +1,6 @@
-The following additions to Softfloat 3a were required to enable Binary Floating Point support consistent with the z/Architecture Principles of Operation, Eleventh Edition (March, 2015), SA22-7832-10.
+The following additions to Softfloat 3a were required to enable Binary Floating Point support consistent with the z/Architecture Principles of Operation, Eleventh Edition (March, 2015), SA22-7832-10 (PoO), and to support operation in a multi-threaded (Hercules multiple processor support).  
 
-These changes represent adaptation of Softfloat 3a to the implementation-specific functionality for Binary Floating Point in z/Architecture Principles of Operation.  That functionality specifies matters that are left as implementation-dependent in the 2008 standard.  It includes some functionality defined in the 1985 standard but not explicitly specified in the 2008 standard.  That 1985 standard functionality is consistent with implementation specific permitted functionality described in the 2008 standard.  
+The PoO provides exact specifications for matters that are left as implementation-dependent in the 2008 standard.  It includes some functionality defined in the 1985 standard but not explicitly specified in the 2008 standard.  That 1985 standard functionality is consistent with permitted implementation specific functionality described in the 2008 standard.  
 
 * Addition of the ability to retrieve a scaled version of the result from the immediately previous operation.  This ability is limited to those operations that must round a result to fit that result into the target format.  A scale factor is specified by the caller to support normal scaling and the scaling required for Load Rounded.  The IEEE-754 1985 standard included scaled results, while the 2008 standard does not.  Figure 19-8 on page 19-9 of SA22-7832-10 describes when scaled results should be returned and which scale factors should be used.  
 
@@ -17,6 +17,8 @@ These changes represent adaptation of Softfloat 3a to the implementation-specifi
 * Changed the default for "detect tininess" to "detect tininess before rounding," consistent with the discussion on page 9-22, Programming Notes, 3(b), and following "Each of the above items is discussed below," (b) second paragraph, right hand column, of SA22-7832-10.
 
 * Changed convert to unsigned integer to return zero instead of the maximum unsigned integer value when a negative input is provided.  This is required by 1-3 and 5-7 of Figure 19-19 on page 19-26 of SA22-7832-10.
+
+* Changed the variables comprising the Softfloat global state (softfloat_exception_flags, softfloat_roundingMode, and the added softfloat_raw structure) to use thread-local storage.  Preprocessor code is used to deal with implementation-specific variations in thread-local storage declarations.  
 
 During the course of these modifications, and respecting the fact that I am not an expert on the binary floating point standards included in IEEE-754 2008, there were no instances where Softfloat 3a operated incorrectly or outside of compliance with those standards.  
 
