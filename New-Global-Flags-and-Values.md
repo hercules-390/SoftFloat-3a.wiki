@@ -40,7 +40,7 @@ These values may appear with any other value in `softfloat_exceptionFlags`.  The
 
     extern SF_THREAD_LOCAL softfloat_raw_t softfloat_raw;
 
-The value stored in softfloat_rawSig64 and softfloat_rawSig0 are stored in the precision-independent form used by Softfloat 3a for 32- and 64-bit significands.  The binary point is located two bits to the right of the left-most bit position.  The units position is explicitly included. Pictorially:  
+The value stored in `softfloat_raw.Sig64` and `softfloat_raw.Sig0` are stored in the precision-independent form used by Softfloat 3a for 32- and 64-bit significands.  The binary point is located two bits to the right of the left-most bit position.  The units position is explicitly included. Pictorially:  
 
                      -----------------------------------------------
     bit              | 0 1 V 2 3 4 5 6 7 8 9 10 11 12 13 14... 127 |
@@ -49,13 +49,13 @@ The value stored in softfloat_rawSig64 and softfloat_rawSig0 are stored in the p
 
 Note that Softfloat 3a _does not_ use this format for 128-bit values internally.  
 
-The unbiased exponent is one less than a true unbiased exponent.  There is no format-related bias applied, allowing the value to be re-biased to any precision, as would be required for emulation of the return of a scaled result from Load Rounded.  The "one less" part is consistent with the Softfloat 3a internal representation of an exponent.  When converting to a target (interchange) format, the significand is shifted to make room for a sign and exponent, and the explicit units position and any higher-order carry are added to the exponent and disappear from the signficand.  Elegant, but really obscure to read in code.   
+The unbiased exponent in `softfloat_raw.exp` is one less than a true unbiased exponent.  There is no format-related bias applied, allowing the value to be re-biased to any precision, as would be required for emulation of the return of a scaled result from Load Rounded.  The "one less" part is consistent with the Softfloat 3a internal representation of an exponent.  When converting to a target (interchange) format, the significand is shifted to make room for a sign and exponent, and the explicit units position and any higher-order carry are added to the exponent and disappear from the signficand.  Elegant, but really obscure to read in code.   
 
 Inexact, incremented, and tiny flags are preserved because the rounded non-trap result often needs different flags returned from those to be reported with the scaled result.  
 
 A value of 1.0 would be stored as:
 
-    Exponent 0, rawSig64: 4000000000000000 0000000000000000
+    softfloat_raw.exp 0, softfloat_raw.Sig64: 4000000000000000 0000000000000000
 
 Conversion to short precision 32-bit floating point consists of:
 
