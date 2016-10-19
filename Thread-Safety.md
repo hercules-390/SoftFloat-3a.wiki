@@ -1,0 +1,1 @@
+This repository includes modifications to Softfloat 3a to support concurrent use of the library by multiple concurrent threads.  This is required to support Hercules, which allows multiple emulated CPUs.  
