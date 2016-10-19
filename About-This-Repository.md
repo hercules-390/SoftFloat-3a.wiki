@@ -1,6 +1,6 @@
 The source directory and its subdirectories are the original Softfloat 3a package, distributed under the terms of the its original BSD license.  Minor changes have been made in the include statements at the beginning of each file.  
 
-All modified and new materials are contained in the hercsources directory, including modified header files.  
+All modified and new functions are contained in the hercsources directory.  The two modified header files exist in their original locations.  The pre-modification version of softfloat.h is renamed softfloat.h.preherc.  The pre-modification version of specialize.h is named softfloat-specialze.h.   
 
 Should you wish to modify additional Softfloat 3a files, you will need to copy the file to be modified to the hercsources directory and change the CMakeLists.txt file to reflect the newly modified file.
 
