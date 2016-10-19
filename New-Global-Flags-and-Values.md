@@ -28,13 +28,17 @@ These values may appear with any other value in `softfloat_exceptionFlags`.  The
 
 ####Support the Return of Scaled Results
 
-     uint_fast64_t softfloat_rawSig64;       /* Rounded significand bits 0-63         */
-     uint_fast64_t softfloat_rawSig0;        /* Rounded significand bits 64-128       */
-     int_fast16_t  softfloat_rawExp;         /* signed unbiased exponent              */
-     bool          softfloat_rawSign;        /* sign of result                        */
-     bool          softfloat_rawInexact;     /* Is raw result inexact                 */
-     bool          softfloat_rawIncre;       /* Has rounded result been incremented   */
-     bool          softfloat_rawTiny;        /* Was rounded result a subnormal        */
+    typedef struct {                /* fields needed to return a scaled result  */
+        uint_fast64_t Sig64;        /* Rounded significand bits 1-63    */
+        uint_fast64_t Sig0;         /* Rounded significand bits 64-128  */
+        int_fast16_t  Exp;          /* signed unbiased exponent         */
+        bool          Sign;         /* sign of result                   */
+        bool          Inexact;      /* Is raw result inexact            */
+        bool          Incre;        /* Was rounded result incremented   */
+        bool          Tiny;         /* Was rounded result a subnormal   */
+            } softfloat_raw_t;
+
+    extern SF_THREAD_LOCAL softfloat_raw_t softfloat_raw;
 
 The value stored in softfloat_rawSig64 and softfloat_rawSig0 are stored in the precision-independent form used by Softfloat 3a for 32- and 64-bit significands.  The binary point is located two bits to the right of the left-most bit position.  The units position is explicitly included. Pictorially:  
 
