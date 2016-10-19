@@ -1,1 +1,5 @@
-This repository includes modifications to Softfloat 3a to support concurrent use of the library by multiple concurrent threads.  This is required to support Hercules, which allows multiple emulated CPUs.  
+This repository includes modifications to Softfloat 3a to support concurrent use of the library by multiple concurrent threads.  This is required to support Hercules, which allows multiple emulated CPUs.  Hercules allocates a separate host system thread to each emulated CPU.  Hercules manages thread safety for the data structures that support CPU threads, but libraries that maintain a global state outside of Hercules must be thread safe.  
+
+Softfloat 3a is not, unmodified, thread safe.  It has three global state variables that are used to communicate with calling routines, and modification for IBM Binary Floating Point adds a fourth variable.  One of the global variables, `softfloat_detectTininess`, does not vary during Hercules use, so is in effect a constant and need not be a thread safe variable.  
+
+The modifications to Softfloat 3a use compiler/runtime capabilities to provide thread safety.  
