@@ -18,7 +18,7 @@ The PoO provides exact specifications for matters that are left as implementatio
 
 * Changed convert to unsigned integer to return zero instead of the maximum unsigned integer value when a negative input is provided.  This is required by 1-3 and 5-7 of Figure 19-19 on page 19-26 of SA22-7832-10.
 
-* Changed the variables comprising the Softfloat global state (softfloat_exception_flags, softfloat_roundingMode, and the added softfloat_raw structure) to use thread-local storage.  Preprocessor code is used to deal with implementation-specific variations in thread-local storage declarations.  
+* Changed the variables comprising the Softfloat global state (`softfloat_exceptionFlags`, `softfloat_roundingMode`, and the added `softfloat_raw` structure) to use thread-local storage.  Preprocessor code is used to deal with implementation-specific variations in thread-local storage declarations.  
 
 During the course of these modifications, and respecting the fact that I am not an expert on the binary floating point standards included in IEEE-754 2008, there were no instances where Softfloat 3a operated incorrectly or outside of compliance with those standards.  
 
