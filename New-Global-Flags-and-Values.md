@@ -9,7 +9,7 @@ Two flags and several variables comprising one saved value have been added to So
 
     softfloat_round_stickybit
 
-This value that can be assigned to 'softfloat_roundingMode' to indicate that any rounding should be consistent with the IBM definition of Round for Shorter Precision.  The brief description of this rounding mode is that if bits were shifted out of the rightmost position of the target format, the lowest-order signficand bit will be a one-bit.
+This value that can be assigned to `softfloat_roundingMode` to indicate that any rounding should be consistent with the IBM definition of Round for Shorter Precision.  The brief description of this rounding mode is that if bits were shifted out of the rightmost position of the target format, the lowest-order signficand bit will be a one-bit.
 
 
 ####Added Exception Flags
