@@ -1,6 +1,6 @@
-##Hercules Binary Floating Point Support Library
+##SoftFloat 3a For Hercules
 
-### Note: This is not Softfloat 3a!
+### Note: This is not the original Softfloat 3a!
 
 This is a modified version of Dr. John Hauser's Softfloat 3a package.  You can find the real Softfloat 3a at Dr. Hauser's web site:  http://www.jhauser.us/arithmetic/SoftFloat.html. 
 
