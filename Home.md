@@ -2,7 +2,7 @@
 
 ### Note: This is not the original Softfloat 3a!
 
-This is a modified version of Dr. John Hauser's Softfloat 3a package.  You can find the real Softfloat 3a at Dr. Hauser's web site:  http://www.jhauser.us/arithmetic/SoftFloat.html. 
+This is a _modified_ version of Dr. John Hauser's Softfloat 3a package.  You can find the real Softfloat 3a at Dr. Hauser's web site:  http://www.jhauser.us/arithmetic/SoftFloat.html. 
 
 The modifications enable this variant of the Softfloat 3a library to be used as part of the binary floating point emulation included in Hercules 4.0 (Hyperion).
 
