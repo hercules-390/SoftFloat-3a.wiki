@@ -19,3 +19,8 @@ Useful links:
 Modifications to Softfloat 3a routines have been placed in the public domain.  The original code, including the unmodified portions of those routines that have been modified, are subject to the original Softfloat 3a license.  The complete license agreement is at the beginning of each Softfloat 3a routine.  
 
 Three added routines have been copyright by the author and are available for use under the terms of a 3-clause BSD license that may be found at the start of each of the three routines.  The complete license agreement is at the beginning of each added routine.  
+
+Copyright © 2016 by Stephen R. Orso.  This work is licensed under the Creative
+Commons Attribution-ShareAlike 4.0 International License.  To view a copy of
+ this license, visit  http://creativecommons.org/licenses/by-sa/4.0/ or send
+ a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
