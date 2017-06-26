@@ -1,4 +1,4 @@
-##SoftFloat 3a For Hercules
+## SoftFloat 3a For Hercules
 
 ### Note: This is not the original Softfloat 3a!
 
